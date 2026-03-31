@@ -1,0 +1,114 @@
+# ============================================
+# PYTHON & DJANGO - Environment & Virtual Environment
+# ============================================
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ============================================
+# ENVIRONMENT VARIABLES & SECRETS (IMPORTANT!)
+# ============================================
+
+# Environment variables - NEVER COMMIT THESE!
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# API Keys and Secrets
+secrets.py
+config.py
+credentials.json
+*.pem
+*.key
+*.crt
+
+# ============================================
+# DATABASES
+# ============================================
+
+db.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# LOGS & DEBUG FILES
+# ============================================
+
+*.log
+*.pid
+*.bak
+*.tmp
+debug.log
+error.log
+
+# ============================================
+# IDE & EDITOR FILES
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-*
+
+# Vim
+*.swp
+*.swo
+
+# ============================================
+# OS GENERATED FILES
+# ============================================
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+*.orig
+
+# ============================================
+# PROJECT SPECIFIC
+# ============================================
+
+# Backend
+backend/db.sqlite3
+backend/*.pyc
+backend/__pycache__/
+
+# Frontend - Optional (keep these, don't ignore)
+# frontend/node_modules/  (if you use npm)
+
+# Backups
+*.zip
+*.rar
+*.7z
+backup_*/
